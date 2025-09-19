@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 6.7%; /* #111111 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 6.7%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 6.7%;
+
+    --primary: 0 0% 6.7%; /* #111111 */
+    --primary-foreground: 0 0% 100%; /* #FFFFFF */
+
+    --secondary: 178 100% 32%; /* #00A99D */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 206 100% 45%; /* #0073CE */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 358 80% 67%; /* #FF5A5F */
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 41 100% 50%; /* #FFA700 */
+    --warning-foreground: 0 0% 6.7%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 95%;
+    --ring: 0 0% 6.7%;
+
+    --radius: 0.5rem;
+    
+    /* Status colors for offboarding states */
+    --status-new: 206 100% 45%; /* #0073CE */
+    --status-in-review: 41 100% 50%; /* #FFA700 */
+    --status-in-progress: 178 100% 32%; /* #00A99D */
+    --status-on-hold: 358 80% 67%; /* #FF5A5F */
+    --status-completed: 0 0% 6.7%; /* #111111 */
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* New EOR Hub branding colors */
+    --eor-dark: 256 54% 22%; /* #28195B */
+    --eor-accent: 351 93% 64%; /* #FC5A72 */
+    --eor-black: 0 0% 0%; /* #000000 */
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--eor-black)), hsl(var(--eor-dark)));
+    --gradient-button: linear-gradient(135deg, hsl(var(--eor-dark)), hsl(var(--eor-accent)));
+  }
+
+  .dark {
+    --background: 0 0% 6.7%; /* #111111 */
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%; /* #FFFFFF */
+    --primary-foreground: 0 0% 6.7%;
+
+    --secondary: 178 100% 25%; /* Darker #00A99D */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 206 100% 40%; /* Darker #0073CE */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 358 80% 60%; /* Darker #FF5A5F */
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 41 100% 45%; /* Darker #FFA700 */
+    --warning-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 0 0% 100%;
+    
+    /* Status colors for dark mode */
+    --status-new: 206 100% 50%;
+    --status-in-review: 41 100% 55%;
+    --status-in-progress: 178 100% 35%;
+    --status-on-hold: 358 80% 65%;
+    --status-completed: 0 0% 100%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+}
